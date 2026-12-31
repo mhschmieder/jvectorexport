@@ -33,7 +33,6 @@ module jvectorexport {
     exports com.mhschmieder.jvectorexport.eps;
     exports com.mhschmieder.jvectorexport.pdf;
     exports com.mhschmieder.jvectorexport.svg;
-    requires commons.math3;
     requires java.desktop;
     requires jepswriter;
     requires jgraphics;
