@@ -34,7 +34,6 @@ import com.mhschmieder.jgraphics.color.ColorMode;
 import com.mhschmieder.jgraphics.print.PaperConstants;
 import com.mhschmieder.jgraphics.util.GraphicsUtilities;
 import com.mhschmieder.jgui.util.VectorSource;
-import org.apache.commons.math3.util.FastMath;
 import org.jfree.svg.SVGGraphics2D;
 import org.jfree.svg.SVGHints;
 
@@ -224,8 +223,8 @@ public final class SvgExportUtilities {
         // the canvas size, so that nothing gets clipped during higher-precision
         // floating-point transforms of the graphics transcoding.
         final SVGGraphics2D svgGraphics
-                = new SVGGraphics2D( ( int ) FastMath.ceil( pageWidth ),
-                                     ( int ) FastMath.ceil( pageHeight ) );
+                = new SVGGraphics2D( ( int ) StrictMath.ceil( pageWidth ),
+                                     ( int ) StrictMath.ceil( pageHeight ) );
 
         // Vectorize the text, to avoid missing fonts and to allow more
         // flexibility in how to work with text in downstream applications.
